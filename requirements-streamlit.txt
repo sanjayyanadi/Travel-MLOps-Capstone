@@ -1,0 +1,5 @@
+# Extra dependencies for the Streamlit image (on top of requirements-api.txt)
+streamlit>=1.40
+altair>=5.0
+requests>=2.31
+matplotlib>=3.8

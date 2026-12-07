@@ -1,0 +1,16 @@
+# Core runtime + training (Python 3.11 / 3.12)
+numpy>=2.0
+pandas>=3.0,<4
+scikit-learn==1.9.1        # pinned: must match the version that produced the .joblib artefacts
+joblib>=1.4
+pyyaml>=6.0
+matplotlib>=3.8
+requests>=2.31
+# Tracking
+mlflow>=2.14
+# Serving
+flask>=3.0
+gunicorn>=22.0
+# App
+streamlit>=1.40
+altair>=5.0
